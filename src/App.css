@@ -1,0 +1,126 @@
+body {
+  margin: 0;
+  font-family: "Inter", sans-serif;
+  background: #f3f6fb;
+  color: #111827;
+}
+
+.dashboard {
+  padding: 40px;
+  max-width: 1300px;
+  margin: auto;
+}
+
+/* HEADER */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  margin: 0;
+  font-size: 32px;
+}
+
+.header p {
+  margin-top: 6px;
+  color: #6b7280;
+}
+
+/* DROPDOWN */
+.custom-dropdown {
+  position: relative;
+  width: 300px;
+}
+
+.dropdown-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 12px 20px;
+  background: #ffffff;
+  border: 2px solid #16a34a;
+  border-radius: 22px;
+  cursor: pointer;
+}
+
+.dropdown-left {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.dropdown-list {
+  position: absolute;
+  top: 110%;
+  width: 100%;
+  background: #ffffff;
+  border-radius: 18px;
+  box-shadow: 0 15px 30px rgba(0, 0, 0, 0.08);
+  padding: 10px;
+  margin-top: 10px;
+  z-index: 100;
+}
+
+.dropdown-item {
+  padding: 12px 18px;
+  border-radius: 14px;
+  cursor: pointer;
+  transition: 0.2s ease;
+}
+
+.dropdown-item:hover {
+  background: #f3f4f6;
+}
+
+.dropdown-item.active {
+  background: #e7643e;
+  color: white;
+}
+
+/* CARDS */
+.cards {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 24px;
+}
+
+.card {
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 18px;
+  border: 1px solid #e5e7eb;
+  position: relative;
+}
+
+.icon {
+  width: 48px;
+  height: 48px;
+  background: #e7f3f0;
+  border-radius: 12px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 15px;
+  color: #0f766e;
+}
+
+.card h2 {
+  margin: 0;
+  font-size: 26px;
+}
+
+.card p {
+  margin-top: 6px;
+  color: #6b7280;
+}
+
+.growth {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+  color: #16a34a;
+  font-weight: 600;
+}
